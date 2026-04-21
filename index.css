@@ -1,0 +1,127 @@
+
+    body{
+        background-color: rgb(97, 97, 8);
+
+
+
+        
+    }
+        
+    
+.x{
+    font-family: cairo;
+    font-size: 100px;
+    text-align: center;
+    text-transform: uppercase;
+    color:black;
+    border: 10px blue;
+
+}
+.h{
+font-weight: 100;
+border: 10px gold Solid;
+
+  border-top-left-radius: 40px;
+  text-align: center;
+
+
+
+  
+  border-top-right-radius: 40px;    
+  border-bottom-right-radius: 40px; 
+  border-bottom-left-radius: 40px
+}
+#j{
+    letter-spacing: 50px;
+}
+table{
+     line-height: 50px; 
+     
+     border: 30px gold groove;
+
+  border-top-left-radius: 40px;
+  text-align: center;
+
+  
+  border-top-right-radius: 40px;    
+  border-bottom-right-radius: 40px; 
+  border-bottom-left-radius: 40px;
+
+
+      
+
+}
+img{
+   width: 100;
+   height: 200px;
+   border: 20px gold groove;
+  
+  border-top-right-radius: 40px;    
+  border-bottom-right-radius: 40px; 
+  border-bottom-left-radius: 40px;
+  border-top-left-radius: 40px;
+  text-align: center;
+
+}
+
+   
+
+
+a{
+    font-size: 30px;
+    border: 10px gold groove;
+     border-top-right-radius: 40px;    
+  border-bottom-right-radius: 40px; 
+  border-bottom-left-radius: 40px;
+  border-top-left-radius: 40px;
+  text-align: center;
+
+
+}
+.hamza{
+    width: 1300px;
+    height: 700px;
+
+    
+}
+h2{
+    text-align: center;
+}
+ul{
+    text-align: center;
+    
+     line-height: 50px; 
+     
+     border: 30px gold groove;
+
+  border-top-left-radius: 40px;
+  text-align: center;
+
+  
+  border-top-right-radius: 40px;    
+  border-bottom-right-radius: 40px; 
+  border-bottom-left-radius: 40px;
+
+}
+.m{
+    text-align: center;
+}
+ol{
+     border: 30px gold groove;
+
+  border-top-left-radius: 40px;
+  text-align: center;
+
+  
+  border-top-right-radius: 40px;    
+  border-bottom-right-radius: 40px; 
+  border-bottom-left-radius: 40px;
+}
+
+    
+
+
+
+
+
+
